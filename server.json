@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "community.moments/events",
+  "title": "Moments Events",
+  "description": "Find local events across 53 cities, build day itineraries, inspect city stats, and subscribe to live city calendars.",
+  "version": "1.2.1",
+  "websiteUrl": "https://moments.community",
+  "icons": [
+    {
+      "src": "https://moments.community/logo-app.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/moments-ikt/moments-mcp",
+    "source": "github",
+    "id": "1500261992"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moments.community/api/v1/public/mcp"
+    }
+  ]
+}

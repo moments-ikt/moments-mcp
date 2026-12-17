@@ -1,5 +1,7 @@
 # Moments Events MCP Server
 
+[![mcptry](https://mcptry.com/badge/community.moments/events)](https://mcptry.com/servers/community.moments/events)
+
 Official Model Context Protocol (MCP) manifest and integration guide for **[Moments](https://moments.community)** — real-time local events, concerts, culture, food, sports, workshops, and free activities across **53 cities worldwide**.
 
 - **Endpoint (Streamable HTTP, JSON-RPC 2.0):** `https://moments.community/api/v1/public/mcp`
